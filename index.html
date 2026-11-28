@@ -7,19 +7,25 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Sheethal Bhat, Pattern Recognition Lab, FAU Erlangen-Nürnberg: neuroimaging in neurodegenerative disease, vision-language models and detection for medical imaging, reproducible evaluation.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,650&family=Public+Sans:wght@400;600&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 <header class="bar"><div class="bar-in">
   <a class="brand" href="./">Sheethal Bhat</a>
   <nav class="nav" aria-label="Main">
     <a href="./" aria-current="page">Home</a>
-    <a href="research/harness.html">Benchmark</a>
-    <a href="research/dmn.html">Network dynamics</a>
-    <a href="research/multimodal.html">Multimodal</a>
+    <div class="dd">
+      <button class="dd-btn" type="button" aria-haspopup="true">Neuro research <span aria-hidden="true">▾</span></button>
+      <div class="dd-menu">
+        <a href="research/harness.html">Connectivity benchmark</a>
+        <a href="research/dmn.html">Network dynamics</a>
+        <a href="research/multimodal.html">Multimodal MRI</a>
+      </div>
+    </div>
     <a href="software.html">Software</a>
     <a href="#publications">Medical imaging AI</a>
     <a href="#students">Students</a>
+    <a href="collaboration.html">Collaboration</a>
     <a href="experience.html">Experience</a>
   </nav>
 </div></header>
@@ -42,7 +48,7 @@
   </section>
 
   <nav class="tiles" aria-label="Sections">
-    <button class="tile" type="button" data-panel="areas" aria-controls="areas">
+    <button class="tile wide" type="button" data-panel="areas" aria-controls="areas">
       <span class="tile-t">Research areas</span>
       <span class="tile-d">Neuroimaging · vision-language models · detection across modalities</span>
       <span class="tile-go" aria-hidden="true">Open</span>
@@ -70,6 +76,11 @@
     <a class="tile" href="experience.html">
       <span class="tile-t">Experience and education</span>
       <span class="tile-d">Siemens Healthineers, Intel, Carnegie Mellon, IBM, and degrees</span>
+      <span class="tile-go" aria-hidden="true">Go to page</span>
+    </a>
+    <a class="tile wide-end" href="collaboration.html">
+      <span class="tile-t">Collaboration</span>
+      <span class="tile-d">Delegation to India 2026, academic visits and research partners</span>
       <span class="tile-go" aria-hidden="true">Go to page</span>
     </a>
   </nav>
@@ -243,6 +254,29 @@
       </div>
       <p class="small muted">Co-authored work and patents are listed on my
       <a href="https://lme.tf.fau.de/persons/sheethal-bhat/">lab profile</a>.</p>
+      <h3 class="deck-h">Talks and posters</h3>
+      <div class="deck small-deck" tabindex="0" aria-label="Photos of talks and posters; scroll sideways for more">
+        <figure class="slide">
+          <a href="assets/photos/cvip-2025-talk.jpg"><img src="assets/photos/thumbs/cvip-2025-talk.jpg" alt="Sheethal Bhat giving a talk in a lecture hall, slide titled Motivation: scalable abnormality classification and detection" width="533" height="400" loading="lazy"></a>
+          <figcaption>Talk at CVIP 2025 on foundation models for abnormality detection.</figcaption>
+        </figure>
+        <figure class="slide">
+          <a href="assets/photos/miccai-2025-poster.jpg"><img src="assets/photos/thumbs/miccai-2025-poster.jpg" alt="Sheethal Bhat pointing at the Exemplar Med-DETR poster at MICCAI 2025" width="300" height="400" loading="lazy"></a>
+          <figcaption>Exemplar Med-DETR poster, MICCAI 2025, Daejeon.</figcaption>
+        </figure>
+        <figure class="slide">
+          <a href="assets/photos/ecr-2026-poster.jpg"><img src="assets/photos/thumbs/ecr-2026-poster.jpg" alt="Sheethal Bhat next to her electronic poster screen at the European Congress of Radiology 2026" width="300" height="400" loading="lazy"></a>
+          <figcaption>E-poster at ECR 2026, Vienna.</figcaption>
+        </figure>
+        <figure class="slide">
+          <a href="assets/photos/ecr-2026-group.jpg"><img src="assets/photos/thumbs/ecr-2026-group.jpg" alt="Sheethal Bhat with five colleagues in the exhibition hall at ECR 2026" width="301" height="400" loading="lazy"></a>
+          <figcaption>With colleagues at ECR 2026.</figcaption>
+        </figure>
+        <figure class="slide">
+          <a href="assets/photos/miccai-2026-fau-group.jpg"><img src="assets/photos/thumbs/miccai-2026-fau-group.jpg" alt="Large FAU group standing behind giant MICCAI 26 letters outside the conference centre" width="600" height="400" loading="lazy"></a>
+          <figcaption>The FAU group at MICCAI 2026, Strasbourg.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="panel" id="students" aria-labelledby="students-h" hidden>
@@ -336,6 +370,6 @@
   <p>Text on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; the
   portrait photo is excluded.</p>
 </div></footer>
-<script src="assets/tiles.js?v=4"></script>
+<script src="assets/tiles.js?v=7"></script>
 </body>
 </html>
