@@ -228,3 +228,18 @@ address.contact { font-style: normal; text-align: left; line-height: 1.7; }
 .dd:hover .dd-menu, .dd:focus-within .dd-menu { display: flex; }
 .dd-menu a { color: var(--muted); text-decoration: none; white-space: nowrap; }
 .dd-menu a:hover, .dd-menu a[aria-current="page"] { color: var(--fg); text-decoration: underline; }
+
+/* collaboration page: a list of trips, newest first, each in the same shape */
+.glance { background: var(--panel); border: 1px solid var(--rule); border-radius: 10px; padding: 1rem 1.2rem; max-width: 52rem; }
+.glance-h { font-size: 1rem; margin: 0 0 .5rem; }
+.glance ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
+.glance a { text-decoration: none; }
+.glance a:hover { text-decoration: underline; }
+.glance .when { display: inline-block; min-width: 8.5rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.trip { display: grid; gap: .9rem; padding-top: 1.6rem; border-top: 1px solid var(--rule); scroll-margin-top: 1rem; }
+.trip > * { min-width: 0; }
+.trip > h2 { margin-top: 0; }
+.trip-meta { font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.trip > p:not(.small) { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.trip h3 { font-size: 1rem; }
+.links { display: grid; gap: .35rem; }
