@@ -275,5 +275,5 @@ details.tripbox[open] > .tb-body { animation: reveal .25s ease; }
   details.tripbox > summary::after { transition: none; } }
 .tb-body .tbl { border-top-color: var(--fg); }
 .tb-body table td:first-child { font-weight: 600; width: 38%; }
-table.grants td:first-child { width: 4.5rem; font-variant-numeric: tabular-nums; color: var(--muted); }
+table.grants td:first-child { width: 5.5rem; white-space: nowrap; font-variant-numeric: tabular-nums; color: var(--muted); }
 table.grants td:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
