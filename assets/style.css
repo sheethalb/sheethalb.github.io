@@ -215,6 +215,8 @@ address.contact { font-style: normal; text-align: left; line-height: 1.7; }
 .deck .slide a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .small-deck .slide img { height: 9rem; }
 .deck-h { margin-top: .6rem; }
+.year-h { margin: 1.8rem 0 .8rem; padding-top: .8rem; border-top: 1px solid var(--rule, #3a4150); font-size: 1.25rem; }
+.year-h:first-of-type { margin-top: 1.2rem; }
 
 /* top menu: the three neuro project pages sit in one drop-down */
 .nav { align-items: baseline; }
